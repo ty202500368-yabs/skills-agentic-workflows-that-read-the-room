@@ -23,6 +23,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 safe-outputs:
   create-pull-request:
     title-prefix: "[github-info] "
@@ -38,8 +39,9 @@ Read `notes/mona-notes.md` and `site/content/github-info.md`. Fetch and review:
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
-Update `site/content/github-info.md` only when either official source supports a
+Update `site/content/github-info.md` only when a listed source supports a
 useful, new update for GitHub Info's developer audience. Keep the content short
 and practical, preserve relevant existing information, and cite the specific
 source URL for every addition or changed claim. Do not infer details beyond the
