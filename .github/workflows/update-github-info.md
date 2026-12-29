@@ -11,6 +11,7 @@ permissions:
   pull-requests: read
 strict: true
 model-routing: false
+model: claude-sonnet-5
 tools:
   edit: true
   web-fetch: {}
