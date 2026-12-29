@@ -10,6 +10,7 @@ permissions:
   contents: read
   pull-requests: read
 strict: true
+model-routing: false
 tools:
   edit: true
   web-fetch: {}
